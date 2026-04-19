@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "headlinePrefix": "We are a",
+    "headlineGradient": "technology provider",
+    "subheadline": "Helping restaurants grow faster",
+    "cta": "Get Started"
+  },
+  "featuresSection": {
+    "title": "More ways Grafterr can help you",
+    "titleAccent": "grow your business",
+    "subtitle": "All-in-one platform for restaurants",
+    "products": [
+      {
+        "title": "Point of Sale",
+        "image": "/images/pos.jpeg"
+      },
+      {
+        "title": "Self-service",
+        "image": "/images/self.jpeg"
+      },
+      {
+        "title": "Kitchen management",
+        "image": "/images/kitchen.jpeg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 80px 20px;
+  
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #3b82f6, #f97316);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cta {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  background: linear-gradient(90deg, #3b82f6, #f97316);
+}
+
+/* FEATURES */
+.features {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* CAROUSEL */
+.carousel-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.carousel {
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-track {
+  display: flex; 
+  transition: transform 0.3s ease;
+}
+
+.carousel-item {
+  min-width: 100%; 
+  display: flex;
+  justify-content: center;
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .carousel-item {
+    min-width: 33.33%;
+  }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .carousel-item {
+    min-width: 50%;
+  }
+}
+
+/* CARD */
+.card {
+  width: 280px;
+  padding: 20px;
+  border-radius: 16px;
+  background: white;
+}
+
+.card img {
+  width: 100%;
+}
+
+.card.red {
+  border: 2px solid red;
+}
+
+.card.green {
+  border: 2px solid green;
+}
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/* BUTTON */
+button {
+  padding: 10px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
+
+/* SKELETON */
+.skeleton {
+  height: 200px;
+  background: #eee;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+.shape {
+  position: absolute;
+  border-radius: 50%;
+}
+
+/* Teal circle */
+.shape.teal {
+  width: 20px;
+  height: 20px;
+  background: teal;
+
+  top: 40px;
+  left: 40px;
+}
+
+/* Coral rectangle */
+.shape.coral {
+  width: 16px;
+  height: 16px;
+  background: coral;
+
+  top: 80px;
+  right: 50px;
+}
+
+.shape {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
